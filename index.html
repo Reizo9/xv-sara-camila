@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Invitación digital — Mis XV Años de Sara Camila Zaragoza Hernández">
+<title>Mis XV Años · Sara Camila Zaragoza Hernández</title>
+<!-- Vista previa al compartir el link (WhatsApp/Facebook): título, descripción y foto.
+     El sitio vive en GitHub Pages: https://reizo9.github.io/xv-sara-camila/ -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://reizo9.github.io/xv-sara-camila/">
+<meta property="og:title" content="Te invito a mis XV años">
+<meta property="og:description" content="Sara Camila Zaragoza Hernández · Domingo 13 de diciembre de 2026 · Misa 8:00 p. m. · Salón Campestre Loreto, Tonalá, Jalisco">
+<meta property="og:image" content="https://reizo9.github.io/xv-sara-camila/img/og-invitacion.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sara Camila riendo con su vestido azul — Te invito a mis XV años">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Te invito a mis XV años">
+<meta name="twitter:description" content="Sara Camila Zaragoza Hernández · Domingo 13 de diciembre de 2026 · Misa 8:00 p. m. · Tonalá, Jalisco">
+<meta name="twitter:image" content="https://reizo9.github.io/xv-sara-camila/img/og-invitacion.jpg">
+<!--
+  INVITACIÓN XV — SARA CAMILA ZARAGOZA HERNÁNDEZ
+  Para editar: busca las marcas EDITAR en este archivo.
+  Fecha: domingo 13 de diciembre de 2026; misa 8:00 p. m.; cóctel de bienvenida 9:30 p. m.
+  Música: reemplaza audio/cancion.mp3 por cualquier canción en MP3.
+  Fotos: carpeta img/ (foto-1.jpg es la portada; 5 fotos).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- ============ MARIPOSAS Y BRILLITOS ============ -->
+<div class="capa-efectos" id="capa-efectos" aria-hidden="true"></div>
+
+<!-- ============ SOBRE / PORTADA ============ -->
+<div id="sobre" class="sobre" role="button" aria-label="Abrir invitación" tabindex="0">
+  <div class="sobre-cuerpo">
+    <div class="sobre-solapa"></div>
+    <div class="sobre-tarjeta">
+      <p class="sobre-texto">Tienes una invitación</p>
+      <p class="sobre-nombre">Sara Camila</p>
+      <p class="sobre-sub">Mis XV Años</p>
+    </div>
+    <div class="sobre-sello" aria-hidden="true">SC</div>
+    <p class="sobre-ayuda">Toca para abrir</p>
+  </div>
+</div>
+
+<!-- ============ MÚSICA ============ -->
+<audio id="musica" src="audio/cancion.mp3" loop preload="auto"></audio>
+<button id="btn-musica" class="btn-musica" aria-label="Activar o silenciar música" title="Música">♪</button>
+
+<!-- ============ INVITACIÓN ============ -->
+<main id="invitacion" class="invitacion" hidden>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-pista">
+      <img class="hero-foto activa" src="img/foto-1.jpg" alt="Sara Camila en el arco del salón">
+      <img class="hero-foto" src="img/foto-2.jpg" alt="Sara Camila con el caballo negro">
+      <img class="hero-foto" src="img/foto-3.jpg" alt="Sara Camila, retrato con corona y ramo">
+      <img class="hero-foto" src="img/foto-4.jpg" alt="Sara Camila con los caballos en el jardín">
+      <img class="hero-foto" src="img/foto-5.jpg" alt="Sara Camila riendo con el caballo negro">
+    </div>
+    <div class="hero-velo"></div>
+    <div class="hero-texto">
+      <p class="hero-sobre">Mis XV Años</p>
+      <h1 class="hero-nombre">Sara Camila</h1>
+      <p class="hero-apellidos">Zaragoza Hernández</p>
+      <div class="adorno" aria-hidden="true"><span>✦</span></div>
+      <p class="hero-frase">Con la bendición de Dios<br>y el amor de mis padres</p>
+    </div>
+  </header>
+
+  <!-- PADRES -->
+  <section class="seccion reveal">
+    <h2 class="seccion-titulo">Mis padres</h2>
+    <div class="adorno" aria-hidden="true"><span>✦</span></div>
+    <p class="padres-nombre">Salvador Zaragoza Quezada</p>
+    <p class="padres-y">&amp;</p>
+    <p class="padres-nombre">María Guadalupe Hernández Fregoso</p>
+    <p class="padres-texto">Tienen el honor de invitarte a celebrar<br>los quince años de su hija.</p>
+  </section>
+
+  <!-- PADRINOS -->
+  <section class="seccion reveal">
+    <h2 class="seccion-titulo">Mis padrinos</h2>
+    <div class="adorno" aria-hidden="true"><span>✦</span></div>
+    <p class="padres-nombre">Perla Leticia Zárate Reyes</p>
+    <p class="padres-y">&amp;</p>
+    <p class="padres-nombre">César Emmanuel González Santana</p>
+  </section>
+
+  <!-- FECHA -->
+  <section id="fecha" class="seccion seccion-fecha reveal">
+    <h2 class="seccion-titulo">Fecha del evento</h2>
+    <div class="adorno" aria-hidden="true"><span>✦</span></div>
+    <p class="fecha-dato">Domingo 13 de diciembre de 2026</p>
+    <p class="fecha-hora">Misa 8:00 p. m. · Cóctel de bienvenida 9:30 p. m.</p>
+  </section>
+
+  <!-- CUENTA REGRESIVA -->
+  <section class="seccion seccion-cuenta reveal">
+    <h2 class="seccion-titulo">Faltan para los XV años</h2>
+    <div class="adorno" aria-hidden="true"><span>✦</span></div>
+    <div class="cuenta" id="cuenta">
+      <div class="cuenta-caja"><span class="cuenta-num" id="cuenta-dias">0</span><span class="cuenta-etiqueta">Días</span></div>
+      <div class="cuenta-caja"><span class="cuenta-num" id="cuenta-horas">00</span><span class="cuenta-etiqueta">Horas</span></div>
+      <div class="cuenta-caja"><span class="cuenta-num" id="cuenta-min">00</span><span class="cuenta-etiqueta">Minutos</span></div>
+      <div class="cuenta-caja"><span class="cuenta-num" id="cuenta-seg">00</span><span class="cuenta-etiqueta">Segundos</span></div>
+    </div>
+    <p class="cuenta-fecha">Domingo 13 de diciembre de 2026 · 8:00 p. m.</p>
+  </section>
+
+  <!-- MISA -->
+  <section class="seccion reveal">
+    <h2 class="seccion-titulo">Ceremonia religiosa</h2>
+    <p class="seccion-sub">Misa de acción de gracias</p>
+    <div class="adorno" aria-hidden="true"><span>✦</span></div>
+    <p class="lugar-nombre">Parroquia Virgen de Guadalupe<br>Modelo de Evangelización</p>
+    <p class="lugar-direccion">Calle Tingüindín 310B, Conj. Hab. Loma Dorada<br>45402 Tonalá, Jalisco</p>
+    <p class="lugar-hora">8:00 de la noche</p>
+    <div class="mapa">
+      <img src="img/mapa-misa.jpg" alt="Mapa de la misa: Parroquia Virgen de Guadalupe, Calle Tingüindín 310B, Tonalá" loading="lazy">
+      <p class="mapa-credito">Mapa © Colaboradores de OpenStreetMap</p>
+    </div>
+    <a class="mapa-enlace" href="https://maps.app.goo.gl/jo6MD63t9GjJfYFb9" target="_blank" rel="noopener">Abrir en Google Maps</a>
+  </section>
+
+  <!-- SALÓN -->
+  <section class="seccion reveal">
+    <h2 class="seccion-titulo">Recepción</h2>
+    <p class="seccion-sub">Te esperamos para celebrar</p>
+    <div class="adorno" aria-hidden="true"><span>✦</span></div>
+    <p class="lugar-nombre">Salón Campestre Loreto</p>
+    <p class="lugar-alias">Terraza / Salón Villa Loreto</p>
+    <p class="lugar-direccion">Av. Patria Ote. 213, 20 de Noviembre Secc. Buenavista 1<br>45404 Tonalá, Jalisco · Frente al Parque Solidaridad</p>
+    <p class="lugar-hora">Cóctel de bienvenida · 9:30 de la noche</p>
+    <div class="mapa">
+      <img src="img/mapa-salon.jpg" alt="Mapa del salón: Salón Campestre Loreto, Av. Patria Ote. 213, Tonalá" loading="lazy">
+      <p class="mapa-credito">Mapa © Colaboradores de OpenStreetMap</p>
+    </div>
+    <a class="mapa-enlace" href="https://www.google.com/maps/search/?api=1&amp;query=Sal%C3%B3n+Campestre+Loreto+Av.+Patria+Ote.+213+Tonal%C3%A1+Jalisco" target="_blank" rel="noopener">Abrir en Google Maps</a>
+  </section>
+
+  <!-- GALERÍA -->
+  <section class="seccion reveal">
+    <h2 class="seccion-titulo">Sara Camila</h2>
+    <div class="adorno" aria-hidden="true"><span>✦</span></div>
+    <div class="carrusel" id="carrusel">
+      <div class="carrusel-pista">
+        <img class="carrusel-foto activa" src="img/foto-1.jpg" alt="Sara Camila en el arco del salón" loading="lazy">
+        <img class="carrusel-foto" src="img/foto-2.jpg" alt="Sara Camila con el caballo negro" loading="lazy">
+        <img class="carrusel-foto" src="img/foto-3.jpg" alt="Sara Camila, retrato con corona y ramo" loading="lazy">
+        <img class="carrusel-foto" src="img/foto-4.jpg" alt="Sara Camila con los caballos en el jardín" loading="lazy">
+        <img class="carrusel-foto" src="img/foto-5.jpg" alt="Sara Camila riendo con el caballo negro" loading="lazy">
+      </div>
+      <button class="carrusel-flecha carrusel-ant" aria-label="Foto anterior">‹</button>
+      <button class="carrusel-flecha carrusel-sig" aria-label="Foto siguiente">›</button>
+      <div class="carrusel-puntos" id="carrusel-puntos"></div>
+      <p class="carrusel-contador"><span id="carrusel-num">1</span> / 5</p>
+    </div>
+    <p class="galeria-ayuda">Toca una foto para verla completa</p>
+  </section>
+
+  <!-- REGALOS -->
+  <section class="seccion seccion-regalos reveal">
+    <h2 class="seccion-titulo">Mesa de regalos</h2>
+    <div class="adorno" aria-hidden="true"><span>✦</span></div>
+    <p class="regalo-icono" aria-hidden="true">🎁</p>
+    <p class="regalo-texto">Tu presencia es el mejor regalo 😄<br>Si gustas llevarme algo, estaremos dando un sobrecito para tu obsequio 😂</p>
+  </section>
+
+  <!-- CONFIRMAR -->
+  <section class="seccion seccion-confirmar reveal">
+    <h2 class="seccion-titulo">Confirma tu asistencia</h2>
+    <div class="adorno" aria-hidden="true"><span>✦</span></div>
+    <p class="confirmar-texto">Tu presencia es el mejor regalo.<br>Escribe tu nombre y confírmanos por WhatsApp.</p>
+    <div class="confirmar-form">
+      <input id="confirmar-nombre" class="confirmar-input" type="text" placeholder="Escribe tu nombre" maxlength="60" autocomplete="name">
+      <button id="confirmar-btn" class="btn btn-whatsapp" type="button">Confirmar por WhatsApp</button>
+      <p id="confirmar-aviso" class="confirmar-aviso" hidden>Escribe tu nombre para confirmar.</p>
+    </div>
+  </section>
+
+  <footer class="pie">
+    <p class="pie-nombre">Sara Camila Zaragoza Hernández</p>
+    <p class="pie-sub">Mis XV Años · Te esperamos</p>
+  </footer>
+</main>
+
+<!-- ============ VISOR DE FOTOS ============ -->
+<div id="visor" class="visor" hidden>
+  <button id="visor-cerrar" class="visor-cerrar" aria-label="Cerrar foto">✕</button>
+  <img id="visor-img" src="" alt="Foto ampliada">
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

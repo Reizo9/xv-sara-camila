@@ -1,0 +1,90 @@
+INVITACIÓN XV — SARA CAMILA ZARAGOZA HERNÁNDEZ
+================================================
+
+Contenido de la carpeta:
+  index.html        Estructura y textos de la invitación
+  css/styles.css    Colores, diseño, sobre y carrusel
+  js/script.js      Sobre que se abre, música, carrusel con desvanecido,
+                    cuenta regresiva y confirmación con nombre
+  img/foto-1.jpg    Foto de portada (en el arco del salón)
+  img/foto-2.jpg    Con el caballo negro
+  img/foto-3.jpg    Retrato con corona y ramo
+  img/foto-4.jpg    Con los dos caballos en el jardín
+  img/foto-5.jpg    Riendo con el caballo negro
+  audio/cancion.mp3 Canción «Mi Princesa de Ojos Claros» (adelanto,
+                    primera mitad, ~2 min, suena en bucle al abrir)
+
+  NOTA: el 2026-11-29 las 5 fotos se sustituyeron por las nuevas
+  de la sesión en el salón (antes eran 4, una era una captura del
+  chat de WhatsApp que se quitó). La música ya no es el vals de
+  caja de música: es la canción personalizada para Camila,
+  extraída del video de melodias-del-alma.com (adelanto, no la
+  canción completa de 3:58; si la desbloquean, se cambia el MP3).
+
+CÓMO ABRIRLA
+  Abre index.html en el navegador del celular o la computadora.
+  Al abrir aparece un sobre azul con sello dorado "SC".
+  Al tocarlo, el sobre se abre, aparece la invitación
+  y empieza a sonar el vals en automático (en bucle).
+  El botón con la nota musical (abajo a la derecha)
+  silencia o vuelve a poner la música.
+
+FECHA Y HORAS — CONFIRMADAS (nota de voz de Reizo 2026-11-29)
+  Fecha: domingo 13 de diciembre de 2026
+  Misa: 8:00 de la noche
+  Cóctel de bienvenida: 9:30 de la noche
+  Ya están puestas en index.html (sección Fecha, Misa y Recepción).
+
+CÓMO EDITAR
+  - Fecha y horas: edita index.html (sección "Fecha del evento",
+    hay marcas <!-- EDITAR -->).
+  - Textos, nombres y direcciones: edita index.html.
+  - Colores: edita css/styles.css (al inicio están las variables
+    --azul-noche, --azul-rey, --morado, --lavanda, --dorado, etc.,
+    sacadas del vestido azul con degradados en morado).
+  - Tipografía: letra semicursiva "Dancing Script" en morado
+    (títulos con degradado lavanda-morado-dorado).
+  - El encabezado es un carrusel automático: las 5 fotos se
+    desvanecen solas cada 4.5 segundos detrás del nombre.
+  - Cuenta regresiva: sección "Faltan para los XV años" con días,
+    horas, minutos y segundos en vivo hasta el 13 dic 2026 20:00.
+  - Confirmación: el invitado escribe su nombre y el mensaje de
+    WhatsApp sale como "Hola, soy [nombre] y confirmo mi
+    asistencia a los XV años de Sara Camila."
+  - Marca DEMO: QUITADA el 29 nov 2026 porque la clienta ya compró
+    la invitación (se borró el div class="marca-demo" de index.html
+    y sus estilos de styles.css).
+  - Mapas: son imágenes fijas (img/mapa-misa.jpg y img/mapa-salon.jpg)
+    hechas con teselas de OpenStreetMap y pin rojo centrado. El mapa
+    embebido de Google salía en gris (Google lo bloquea sin llave) y
+    el de OpenStreetMap se alejaba solo al desplazar la página, por
+    eso ahora es imagen fija. El enlace "Abrir en Google Maps"
+    sigue abriendo Google Maps para guiar.
+  - Música: reemplaza audio/cancion.mp3 por otra canción en MP3
+    con el mismo nombre. No cambies el nombre del archivo.
+  - Fotos: reemplaza los archivos img/foto-1.jpg a foto-5.jpg
+    por otras fotos con el mismo nombre y formato JPG.
+
+DATOS INCLUIDOS
+  Quinceañera: Sara Camila Zaragoza Hernández
+  Papás: Salvador Zaragoza Quezada y María Guadalupe Hernández Fregoso
+  Padrinos: Perla Leticia Zárate Reyes y César Emmanuel González Santana
+  Misa: Parroquia Virgen de Guadalupe Modelo de Evangelización,
+        Calle Tingüindín 310B, Loma Dorada, 45402 Tonalá, Jal.
+  Salón: Salón Campestre Loreto (Terraza / Salón Villa Loreto),
+         Av. Patria Ote. 213, 20 de Noviembre Secc. Buenavista 1,
+         45404 Tonalá, Jal. (frente al Parque Solidaridad)
+  Confirmación: WhatsApp 33 3308 7900
+  Mesa de regalos: sí — "Tu presencia es el mejor regalo 😄 / Si gustas
+  llevarme algo, estaremos dando un sobrecito para tu obsequio 😂"
+  (la pidió Lupe; el sobrecito ES la mesa de regalos).
+
+VISTA PREVIA AL COMPARTIR EL LINK (WhatsApp/Facebook)
+  El <head> lleva meta tags Open Graph: título "Te invito a mis XV años",
+  descripción con fecha y lugares, y foto img/og-invitacion.jpg (1200x630:
+  foto de Sara riendo enmarcada en dorado + texto; script ~/workspace/build_og.py).
+  OJO: og:image apunta a un link temporal válido hasta el 1 dic 2026.
+  Cuando el sitio tenga dirección fija, cambiar og:image por
+  https://<sitio-fijo>/img/og-invitacion.jpg. La vista previa solo se genera
+  si el sitio es público (sin contraseña); el demo de Netlify Drop tiene
+  contraseña y WhatsApp no puede leerlo.
