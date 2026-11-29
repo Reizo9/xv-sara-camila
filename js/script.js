@@ -177,7 +177,7 @@
     }
     avisoConfirmar.hidden = true;
     var texto = "Hola, soy " + nombre + " y confirmo mi asistencia a los XV años de Sara Camila.";
-    window.open("https://wa.me/523333087900?text=" + encodeURIComponent(texto), "_blank");
+    window.open("https://wa.me/523344173393?text=" + encodeURIComponent(texto), "_blank");
   });
   inputNombre.addEventListener("keydown", function (e) {
     if (e.key === "Enter") { e.preventDefault(); btnConfirmar.click(); }
